@@ -4,3 +4,7 @@ e.g.
 <br>
 
 <code> led1 = LedLab(1, name="test_led") </code>
+
+Or
+
+<code> led1 = LedLab(1, "test_led") </code>
